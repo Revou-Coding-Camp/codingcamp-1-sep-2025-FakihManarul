@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>Mini_Project</title>
+</head>
+<body class="min-h-screen flex items-center justify-center bg-gray-200 ">
+    <div class="text-center outline-solid p-4 bg-gray-100">
+  <header>
+    <h1 class="font-bold p-4 text-4xl">Todo List</h1>
+  </header>
+
+  <main>
+    <section>
+      <form id="todo-form">
+        <input 
+          type="text" 
+          id="todo-input" 
+          placeholder="tulis nama anda..." 
+          required
+          class="flex-1 border-rounded-md px-2 py-1 outline "
+        >
+        <input 
+          type="date" 
+          id="date-input" 
+          required
+          class="flex-1 border-rounded-md px-2 py-1 outline m-2"
+        >
+        <button type="submit" class="bg-red-500 text-white px-2 py-1 rounded-md hover:bg-blue-300 font-bold">+</button>
+      </form>
+    </section>
+
+    <section id="control" class="flex justify-between p-2.5">
+      <button id="filter-btn" class=" bg-gray-500 text-white px-3 py-2 rounded-md hover:bg-gray-300">FILTER</button>
+      <button id="delete-all-btn" type="reset" class=" bg-red-500 text-white px-3 py-2 rounded-md hover:bg-blue-300">DELETE ALL</button>
+    </section>
+
+    <!-- Container hasil form todo -->
+    <section class="flex justify-center p-2">
+        <table id="todo-table" class="">
+          <thead class="bg-black text-white">
+            <tr>
+              <th class="px-4 py-2 text-right">Task</th>
+              <th class="px-4 py-2 text-right">Due Date</th>
+              <th class="px-4 py-2 text-right">Status</th>
+              <th class="px-4 py-2 text-right">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Hasil todo akan muncul di sini -->
+          </tbody>
+        </table>
+      </section>
+  </main>
+
+  <footer class="p-4">
+    Since @2025 for FAKIH 
+  </footer>
+
+</div>
+  <script src="JS/javascript.js"></script>
+
+</body>
+</html>
